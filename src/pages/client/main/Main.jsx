@@ -2,7 +2,7 @@ import React, { useContext } from "react";
 import Slidebanner from "../slides/Slidebanner";
 import SlideTop from "../slides/SlideTop";
 import SlideMovie from "../slides/SlideMovie";
-import Slidecountry from "../slides/Slidecountry";
+import Slidecountry from "../slides/SlideCountry";
 import Slidenewfilm from "../slides/Slidenewfilm";
 import Slidehistoryfilm from "../slides/Slidehistoryfilm";
 import SlideRanking from "../slides/SlideRanking";

@@ -7,7 +7,7 @@ import { FiChevronRight, FiCalendar, FiEye } from "react-icons/fi";
 import { FaClock } from "react-icons/fa";
 import { Link } from "react-router-dom";
 
-function Slidecountry({ title, movies }) {
+function SlideCountry({ title, movies }) {
   const [swiperInstance, setSwiperInstance] = useState(null);
   return (
     <div className="flex flex-col md:flex-row">
@@ -105,4 +105,4 @@ function Slidecountry({ title, movies }) {
   );
 }
 
-export default Slidecountry;
+export default SlideCountry;

@@ -3,7 +3,7 @@ import SearchAdmin from "../../../../components/admin/SearchAdmin";
 import ModalCharacter from "./ModalCharacter";
 import { addDocument, updateDocument } from "../../../../services/fibaseService";
 import TableCharacter from "./TableCharacter";
-import logo from "../../../../assets/logo.png";
+import logo from "../../../../assets/Logo.png";
 
 
 const inner = { name: "", description: "",imgUrl:logo  };
