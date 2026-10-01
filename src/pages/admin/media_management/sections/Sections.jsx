@@ -3,7 +3,7 @@ import SearchAdmin from "../../../../components/admin/SearchAdmin";
 import ModalSection from "./ModalSection";
 import { addDocument, updateDocument } from "../../../../services/fibaseService";
 import TableSection from "./TableSection";
-import logo from "../../../../assets/logo.png";
+import logo from "../../../../assets/Logo.png";
 
 const inner = { title: "", movieID: "", imgUrl: logo };
 function Sections() {

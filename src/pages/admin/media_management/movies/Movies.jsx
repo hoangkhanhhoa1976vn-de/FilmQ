@@ -3,7 +3,7 @@ import SearchAdmin from "../../../../components/admin/SearchAdmin";
 import ModalMovie from "./ModalMovie";
 import { addDocument, updateDocument } from "../../../../services/fibaseService";
 import TableMovie from "./TableMovie";
-import logo from "../../../../assets/logo.png";
+import logo from "../../../../assets/Logo.png";
 
 const inner = { name: "", description: "", duration: "", listcate: [], countryID:"", authorID:"", listActor:[],listCharacter:[],createAt: new Date(),planID:"",typeID:"",imgUrl:logo };
 function Movies() { 
